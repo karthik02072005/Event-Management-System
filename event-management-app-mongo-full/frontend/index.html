@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Event Management</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header><h1>Event Management System</h1></header>
+
+    <section id="authSection" class="card">
+      <h2>Register / Login</h2>
+      <div class="dual">
+        <div class="panel">
+          <h3>Admin</h3>
+          <input id="adminRegUser" placeholder="Register username" />
+          <input id="adminRegPass" type="password" placeholder="Register password" />
+          <button id="adminRegisterBtn">Register as Admin</button>
+          <hr/>
+          <input id="adminLoginUser" placeholder="Login username" />
+          <input id="adminLoginPass" type="password" placeholder="Login password" />
+          <button id="adminLoginBtn">Login as Admin</button>
+          <div class="msg" id="adminMsg"></div>
+        </div>
+
+        <div class="panel">
+          <h3>User</h3>
+          <input id="userRegUser" placeholder="Register username" />
+          <input id="userRegPass" type="password" placeholder="Register password" />
+          <button id="userRegisterBtn">Register as User</button>
+          <hr/>
+          <input id="userLoginUser" placeholder="Login username" />
+          <input id="userLoginPass" type="password" placeholder="Login password" />
+          <button id="userLoginBtn">Login as User</button>
+          <div class="msg" id="userMsg"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="mainSection" class="card hidden">
+      <div class="top">
+        <div><strong id="who"></strong> (<span id="roleDisplay"></span>)</div>
+        <div><button id="logoutBtn">Logout</button></div>
+      </div>
+
+      <div id="adminControls" class="hidden">
+        <h3>Admin Panel - Manage Events</h3>
+        <input id="evTitle" placeholder="Title" />
+        <input id="evDate" type="date" />
+        <input id="evLocation" placeholder="Location" />
+        <textarea id="evDesc" placeholder="Description"></textarea>
+        <button id="saveEventBtn">Save Event</button>
+        <div id="adminOpsMsg" class="msg"></div>
+      </div>
+
+      <hr/>
+
+      <div class="searchBox">
+        <input id="searchCity" placeholder="Search venues by city (A* demo)" />
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <div id="venues"></div>
+
+      <h3>Events</h3>
+      <div id="eventsList"></div>
+
+      <h3>My Bookings</h3>
+      <div id="bookingsList"></div>
+    </section>
+
+    <footer class="card small">Demo app — data stored in MongoDB Atlas</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

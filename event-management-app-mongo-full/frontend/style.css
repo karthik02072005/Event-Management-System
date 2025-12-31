@@ -1,0 +1,17 @@
+*{box-sizing:border-box}body{font-family:Inter,Arial,Helvetica,sans-serif;background:linear-gradient(135deg,#89f7fe,#66a6ff);margin:0;padding:20px;min-height:100vh}
+.container{max-width:1000px;margin:0 auto}
+.card{background:rgba(255,255,255,0.95);padding:18px;border-radius:10px;margin-bottom:16px;box-shadow:0 8px 24px rgba(0,0,0,0.12)}
+header h1{margin:0 0 10px}
+.dual{display:flex;gap:16px}
+.panel{flex:1}
+input,textarea,button{width:100%;padding:10px;margin:6px 0;border-radius:8px;border:1px solid #ccc;font-size:1rem}
+button{background:linear-gradient(45deg,#007bff,#00c6ff);color:#fff;border:none;cursor:pointer}
+.hidden{display:none}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.event{background:#f7f7f7;padding:10px;border-radius:8px;margin-bottom:8px}
+.msg{color:#c0392b;margin-top:6px;min-height:18px}
+.small{font-size:0.9rem;text-align:center;color:#333;background:transparent;box-shadow:none}
+.searchBox{display:flex;gap:8px;margin:12px 0}
+.searchBox input{flex:1}
+.controls{display:flex;gap:8px;margin-top:8px}
+.controls button{width:auto;padding:8px 12px}
